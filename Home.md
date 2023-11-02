@@ -26,4 +26,4 @@ Voor het ontwerpen heb ik een metafoor bedacht. In deze metafoor is mijn loopbaa
 
 In dit geval is er niks met code gebouwd, met bouwen bedoel ik dat ik de verschillende tekeningen bij elkaar heb gelegd en ze met elkaar heb verbonden tot een nieuwe eind tekening.
 
-De complete praatplaat is [hier](link naar readme) te vinden.
+De complete praatplaat is [hier](https://github.com/Demivdm/choices-choices-schets-je-ontwikkeling-deeltaak/blob/main/README.md) te vinden.
